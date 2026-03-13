@@ -1,0 +1,1 @@
+# linux-sistem-g-nl-kleri
