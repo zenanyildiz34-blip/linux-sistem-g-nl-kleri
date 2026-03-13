@@ -1,1 +1,1 @@
-# linux-sistem-g-nl-kleri
+# linux-sistem-gunlukleri
